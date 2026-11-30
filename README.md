@@ -143,6 +143,4 @@ The primary objective of TripPilot AI is to explore the practical implementation
 
 TripPilot AI is an educational and experimental project. Travel recommendations, prices and availability should be independently verified before making actual bookings.
 
----
 
-**Built with ❤️ using Python, LangChain, Google Gemini and Agentic AI.**
